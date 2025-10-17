@@ -1,7 +1,7 @@
 # Rust
-/target/
+/rust/target/
 **/*.rs.bk
-Cargo.lock
+/rust/Cargo.lock
 
 # Python
 __pycache__/
@@ -9,11 +9,11 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
+/python/env/
+/python/venv/
+/python/ENV/
+/python/env.bak/
+/python/venv.bak/
 
 # IDE
 .vscode/

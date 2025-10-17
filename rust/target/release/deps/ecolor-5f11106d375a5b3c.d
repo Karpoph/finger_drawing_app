@@ -1,0 +1,11 @@
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/libecolor-5f11106d375a5b3c.rmeta: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/color32.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva_gamma.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/rgba.rs
+
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/libecolor-5f11106d375a5b3c.rlib: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/color32.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva_gamma.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/rgba.rs
+
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/ecolor-5f11106d375a5b3c.d: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/color32.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva_gamma.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/rgba.rs
+
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/lib.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/color32.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva_gamma.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/hsva.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.24.1/src/rgba.rs:

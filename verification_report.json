@@ -1,0 +1,152 @@
+{
+  "timestamp": "2024-01-01T00:00:00Z",
+  "project": "finger-drawing-app",
+  "version": "0.1.0",
+  "checks": [
+    {
+      "name": "Directory: Python component directory",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "Directory: Rust component directory",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "Directory: Rust source directory",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Main hand tracking module",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Python dependencies",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Rust project configuration",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Main Rust application",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Python integration module",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Rust library interface",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Main project documentation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Installation guide",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: User guide",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Project summary",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Build automation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Python package setup",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Demo script",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "File: Git ignore file",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "Python Dependency: cv2",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "Python Dependency: mediapipe",
+      "status": "WARNING",
+      "message": "Not installed"
+    },
+    {
+      "name": "Python Dependency: numpy",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "name": "System Dependency: Rust",
+      "status": "FAIL",
+      "message": "Rust not found"
+    },
+    {
+      "name": "System Dependency: Cargo",
+      "status": "FAIL",
+      "message": "Cargo not found"
+    },
+    {
+      "name": "Python Module: Main hand tracking module",
+      "status": "FAIL",
+      "message": "No module named 'mediapipe'"
+    },
+    {
+      "name": "Python Syntax: python/hand_tracking.py",
+      "status": "FAIL",
+      "message": "[Errno 5] Input/output error: '/mnt/okcomputer/output/finger-drawing-app/python/__pycache__/hand_tracking.cpython-312.pyc.140494399345200' -> '/mnt/okcomputer/output/finger-drawing-app/python/__pycache__/hand_tracking.cpython-312.pyc'"
+    },
+    {
+      "name": "Python Syntax: demo.py",
+      "status": "FAIL",
+      "message": "[Errno 5] Input/output error: '/mnt/okcomputer/output/finger-drawing-app/__pycache__/demo.cpython-312.pyc.140688468208688' -> '/mnt/okcomputer/output/finger-drawing-app/__pycache__/demo.cpython-312.pyc'"
+    },
+    {
+      "name": "Python Syntax: setup.py",
+      "status": "FAIL",
+      "message": "[Errno 5] Input/output error: '/mnt/okcomputer/output/finger-drawing-app/__pycache__/setup.cpython-312.pyc.140394904513584' -> '/mnt/okcomputer/output/finger-drawing-app/__pycache__/setup.cpython-312.pyc'"
+    },
+    {
+      "name": "Rust Build",
+      "status": "FAIL",
+      "message": "[Errno 2] No such file or directory: 'cargo'"
+    }
+  ],
+  "summary": {
+    "total_checks": 27,
+    "passed": 19,
+    "failed": 7,
+    "warnings": 1,
+    "errors": 0
+  },
+  "recommendations": [
+    "Consider addressing warnings for better performance"
+  ]
+}

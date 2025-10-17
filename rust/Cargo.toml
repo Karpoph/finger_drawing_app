@@ -1,0 +1,28 @@
+[package]
+name = "finger-drawing-app"
+version = "0.1.0"
+edition = "2021"
+authors = ["Finger Drawing App Team"]
+description = "Cross-platform finger-tracking drawing application"
+
+[dependencies]
+eframe = "0.24"
+egui = "0.24"
+pyo3 = { version = "0.20", features = ["auto-initialize"] }
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+arboard = "3.3"
+image = "0.24"
+rand = "0.8"
+
+[dependencies.async-std]
+version = "1.12"
+features = ["attributes", "tokio1"]
+
+[[bin]]
+name = "finger-drawing-app"
+path = "src/main.rs"

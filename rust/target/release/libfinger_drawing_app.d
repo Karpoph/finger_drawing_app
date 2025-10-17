@@ -1,0 +1,1 @@
+/home/watens/Documents/webDev/Rust/OKComputer_Finger\ Tracking\ App\ Download/finger-drawing-app/rust/target/release/libfinger_drawing_app.rlib: /home/watens/Documents/webDev/Rust/OKComputer_Finger\ Tracking\ App\ Download/finger-drawing-app/rust/src/hand_tracker.rs /home/watens/Documents/webDev/Rust/OKComputer_Finger\ Tracking\ App\ Download/finger-drawing-app/rust/src/lib.rs

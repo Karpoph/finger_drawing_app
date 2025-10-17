@@ -1,0 +1,10 @@
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/libwayland_sys-053d8bf2890404bb.rmeta: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/common.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/client.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/server.rs
+
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/libwayland_sys-053d8bf2890404bb.rlib: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/common.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/client.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/server.rs
+
+/home/watens/Documents/webDev/Rust/OKComputer_Finger Tracking App Download/finger-drawing-app/rust/target/release/deps/wayland_sys-053d8bf2890404bb.d: /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/lib.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/common.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/client.rs /home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/server.rs
+
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/lib.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/common.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/client.rs:
+/home/watens/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-sys-0.29.5/src/server.rs:
